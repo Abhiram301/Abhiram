@@ -1,24 +1,57 @@
-# 💫 About Me:
-I'm currently student
+<h1 align="center">Hi, I'm Abhiram 👋</h1>
+<p align="center">B.Tech Engineering Student · Full-Stack Developer · Cybersecurity Enthusiast</p>
 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Abhiram301&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Abhiram301&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiram301&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abhiram301&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Abhiram301&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://roadmap-tracker.me"><img src="https://img.shields.io/badge/Live%20Project-Roadmap%20Tracker-blue?style=for-the-badge" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Abhiram301&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About Me
+
+I'm a third-year engineering student who builds full-stack applications and breaks/rebuilds systems to understand how they work. Currently deep into:
+
+- **Cybersecurity & OSINT** — networking fundamentals, Kali Linux, penetration testing basics, working toward eJPT / Security+
+- **Full-stack development** — building and deploying real, multi-user applications end-to-end
+- **Hardware & self-hosting** — running my own infrastructure on a Raspberry Pi 5
+
+I learn by doing — I'd rather break something and rebuild it than read theory about it.
+
+---
+
+### 🔧 Currently Building
+
+**[Roadmap Tracker](https://github.com/Abhiram301/Roadmap-Tracker)** — a full-stack, multi-user, AI-assisted roadmap planning platform
+- React + Vite + TypeScript + Zustand (frontend)
+- Node/Express + SQLite (backend)
+- Google Gemini AI integration for AI-assisted roadmap editing
+- Self-hosted on a Raspberry Pi 5 via Cloudflare Tunnel → [roadmap-tracker.me](https://roadmap-tracker.me)
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages:** Python · Java · TypeScript/JavaScript · C/C++
+
+**Web:** React · Vite · Node.js · Express · SQLite
+
+**Security & Systems:** Kali Linux · Networking · Classical & applied cryptography · Linux administration
+
+**Infrastructure:** Raspberry Pi 5 · Cloudflare Tunnel · PM2 · Tailscale
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abhiram301&theme=dark&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiram301&theme=dark&hide_border=true&layout=compact" height="165" />
+</p>
+
+---
+
+### 📫 Connect
+
+<p>
+  <a href="https://roadmap-tracker.me"><img src="https://img.shields.io/badge/Portfolio-roadmap--tracker.me-informational?style=flat-square" /></a>
+</p>
